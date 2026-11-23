@@ -14,6 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Audiowide&family=Goldman:wght@400;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="../css/mobile.css" />
   </head>
   <body>
     <header class="header">
@@ -52,26 +53,17 @@
           <a class="login" href="./register.html">Đăng ký</a>
         </div>
       </div>
-      <nav class="mobile__nav">
-        <ul class="mobile_nav-list">
-          <li class="mobile_nav-item">
-            <a class="mobile_nav-link" href="../index.html">Trang chủ</a>
-          </li>
-          <li class="mobile_nav-item">
-            <a class="mobile_nav-link" href="./Tools.html">Tools</a>
-          </li>
-          <li class="mobile_nav-item">
-            <a class="mobile_nav-link" href="./service.html">Dịch vụ</a>
-          </li>
-          <li class="mobile_nav-item">
-            <a
-              class="mobile_nav-link"
-              href="https://www.facebook.com/taidangsay"
-              >Liên hệ</a
-            >
-          </li>
-        </ul>
-      </nav>
+      <details class="phone-menu">
+        <summary>Menu</summary>
+        <nav aria-label="Menu">
+            <a href="../index.html">Trang chủ</a>
+            <a href="./Tools.html">Tools</a>
+            <a href="./service.html">Dịch vụ</a>
+            <a href="https://www.facebook.com/taidangsay">Liên hệ</a>
+            <a href="./login.html">Đăng nhập</a>
+            <a href="./register.html">Đăng ký</a>
+        </nav>
+      </details>
     </header>
     <section id="register">
       <div class="container">
